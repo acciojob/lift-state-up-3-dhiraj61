@@ -1,1 +1,14 @@
 
+.parent{
+    background-color: rgb(0, 255, 0);
+    height: 100%;
+    width: 100%;
+}
+
+.child1{
+    background-color: rgb(191, 0, 0);
+}
+
+.child2{
+    background-color: #ffc800;
+}
